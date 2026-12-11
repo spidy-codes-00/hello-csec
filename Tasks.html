@@ -1,0 +1,201 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>My Tasks</title>
+  </head>
+  <body>
+    <header>
+      <h1>task nest</h1>
+      <nav>
+        <a href="index.html">Task Nest</a>
+        <a href="dash.html">Dashboard</a>
+        <a href="Tasks.html">My Tasks</a>
+        <a href="cat.html">Categories</a>
+        <a href="about.html">About</a>
+      </nav>
+      <p>user:summer</p>
+    </header>
+    <hr />
+    <br />
+    <table width="600">
+      <tr>
+        <th width="100">title</th>
+        <th width="100">dicription</th>
+        <th width="100">due date</th>
+        <th width="100">Priority</th>
+        <th width="100">Category</th>
+        <th width="100">status</th>
+        <th width="100">completed</th>
+        <th width="100">action</th>
+      </tr>
+      <tr align="center">
+        <td>study</td>
+        <td>practice</td>
+        <td>2026-12-12</td>
+        <td>high</td>
+        <td>education</td>
+        <td>pending</td>
+        <td>
+          <input type="checkbox" />
+        </td>
+
+        <td><button>edit</button></td>
+        <td><button>delete</button></td>
+      </tr>
+      <tr align="center">
+        <td>visit mom</td>
+        <td>go see my mother</td>
+        <td>2026-12-23</td>
+        <td>high</td>
+        <td>personal</td>
+        <td>pending</td>
+        <td>
+          <input type="checkbox" />
+        </td>
+        <td><button>edit</button></td>
+        <td><button>delete</button></td>
+      </tr>
+      <tr align="center">
+        <td>buy shoe</td>
+        <td>floiflop</td>
+        <td>2026-10-23</td>
+        <td>medium</td>
+        <td>personal</td>
+        <td>completed</td>
+        <td>
+          <input type="checkbox" />
+        </td>
+        <td><button>edit</button></td>
+        <td><button>delete</button></td>
+      </tr>
+      <tr align="center">
+        <td>go to hospital</td>
+        <td>get checked</td>
+        <td>2026-11-20</td>
+        <td>high</td>
+        <td>health</td>
+        <td>in-progres</td>
+        <td>
+          <input type="checkbox" />
+        </td>
+        <td><button>edit</button></td>
+        <td><button>delete</button></td>
+      </tr>
+      <tr align="center">
+        <td>submit your CV</td>
+        <td>go see my mother</td>
+        <td>2026-12-17</td>
+        <td>high</td>
+        <td>work</td>
+        <td>completed</td>
+        <td>
+          <input type="checkbox" />
+        </td>
+        <td><button>edit</button></td>
+        <td><button>delete</button></td>
+      </tr>
+    </table>
+    <br />
+    <hr />
+
+    <form>
+      <div>
+        <label for="title">Task Title</label>
+        <input type="text" id="title" name="title" placeholder="wash clothe" />
+      </div>
+      <br />
+      <div>
+        <label for="discribe"> Task Discription</label>
+        <textarea
+          ="id"
+          ="discribe"
+          name="discribe"
+          placeholder="discribe your task"
+        ></textarea>
+      </div>
+      <br />
+      <div>
+        <label for="date"> Due Date</label>
+        <input type="date" id="date" name="date" />
+      </div>
+      <br />
+      <div>
+        <label for="Priority">Priority:</label>
+        <select id="Priority" name="Priority">
+          <option value="">select Priority</option>
+          <option value="low">low</option>
+          <option value="medium">medium</option>
+          <option value="high">high</option>
+        </select>
+      </div>
+      <br />
+      <div>
+        <label for="Category">Category:</label>
+        <select id="Category" name="Category">
+          <option value="">select Category</option>
+          <option value="personal">personal</option>
+          <option value="education">education</option>
+          <option value="work">work</option>
+          <option value="health">health</option>
+          <option value="other">other</option>
+        </select>
+      </div>
+      <br />
+      <div>
+        <label for="status">status:</label>
+        <select id="status" name="status">
+          <option value="">select status</option>
+          <option value="pending">pending</option>
+          <option value="in-progress">in-progress</option>
+          <option value="completed">Completed</option>
+        </select>
+      </div>
+      <br />
+      <div>
+        <input type="submit" />
+      </div>
+      <div>
+        <label for="reminder"> set task reminder</label>
+        <input type="checkbox" id="reminder" name="reminder" />
+      </div>
+    </form>
+    <hr />
+    <section>
+      <h2>search and filter task</h2>
+      <form>
+        <label for="search"> search by task name</label>
+        <input type="search" id="search" name="search" />
+        <label for="search- Category"> Category</label>
+        <select type="search" id="search" name="search">
+          <option></option>
+          <option value="">all Category</option>
+          <option value="personal">personal</option>
+          <option value="education">education</option>
+          <option value="work">work</option>
+          <option value="health">health</option>
+          <option value="other">other</option>
+        </select>
+        <label for=" search-status">status:</label>
+        <select id=" search-status" name="status">
+          <option value="">all status</option>
+          <option value="pending">pending</option>
+          <option value="in-progress">in-progress</option>
+          <option value="completed">Completed</option>
+        </select>
+        <button type="submit ">search</button>
+      </form>
+    </section>
+    <footer>
+      <h2>task nest</h2>
+      <p>organize task, manage your time</p>
+      <p>&copy; 2026 task nest. all rights reserved.</p>
+      <p>developed by summer seid</p>
+      <p>
+        contact
+        <a href="mailto:your-email@gmail.com"> email me </a>
+      </p>
+    </footer>
+  </body>
+</html>
