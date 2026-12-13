@@ -3,49 +3,54 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="../css/style.css" />
     <title>Dashboard</title>
   </head>
   <body>
-    <header>
-      <h1>task nest</h1>
-      <nav>
+    <header class="header">
+      <h1 class="logo">Task nest</h1>
+      <nav class="navbar">
         <a href="dash.html">Task Nest</a>
         <a href="dash.html">Dashboard</a>
         <a href="Tasks.html">My Tasks</a>
         <a href="cat.html">Categories</a>
         <a href="about.html">About</a>
       </nav>
-      <p>user:summer</p>
+      <p class="profile">user:summer</p>
     </header>
-    <hr />
-    <main>
-      <section>
+
+    <main class="dashbored">
+      <section class="welcome">
         <h2>welcome to your dashbored</h2>
         <p>
           Stay organized, manage your daily responsibilities, and keep track of
           your progress with TaskNest.
         </p>
       </section>
-      <section>
-        <h2>task overview</h2>
-        <table width="400">
-          <tr>
-            <th width="100">Total Task</th>
-            <th width="100">Completed Task</th>
-            <th width="100">pending task</th>
-            <th width="100">overdue task</th>
-          </tr>
-          <tr align="center">
-            <td>8</td>
-            <td>2</td>
-            <td>4</td>
-            <td>2</td>
-          </tr>
-        </table>
+      <section class="overview">
+        <h2>Task overview</h2>
+        <div class="stats-grid">
+          <article class="stat-card">
+            <p class="stat num">8</p>
+            <p class="stat name">total task</p>
+          </article>
+          <article class="stat-card">
+            <p class="stat num">2</p>
+            <p class="stat name">completed task</p>
+          </article>
+          <article class="stat-card">
+            <p class="stat num">4</p>
+            <p class="stat name">pending task</p>
+          </article>
+          <article class="stat-card">
+            <p class="stat num">2</p>
+            <p class="stat name">overdue task</p>
+          </article>
+        </div>
       </section>
     </main>
-    <hr />
-    <footer>
+
+    <footer class="footer">
       <h2>task nest</h2>
       <p>organize task, manage your time</p>
       <p>&copy; 2026 task nest. all rights reserved.</p>
